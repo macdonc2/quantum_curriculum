@@ -1,0 +1,167 @@
+site_name: Quantum Mechanics — from wave mechanics to the frontier
+docs_dir: modules
+site_dir: site
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+markdown_extensions:
+  - tables
+  - footnotes
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.details
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+exclude_docs: |
+  code/
+validation:
+  links:
+    not_found: warn
+nav:
+  - Syllabus: index.md
+  - Notation and conventions: notation.md
+  - "Module 00: Orientation and mathematical toolkit":
+      - 00-orientation/README.md
+      - Problems: 00-orientation/problems.md
+      - Solutions: 00-orientation/solutions.md
+  - "Module 01: Origins and the Schrödinger equation":
+      - 01-origins-and-wave-mechanics/README.md
+      - Problems: 01-origins-and-wave-mechanics/problems.md
+      - Solutions: 01-origins-and-wave-mechanics/solutions.md
+  - "Module 02: The formalism":
+      - 02-formalism/README.md
+      - Problems: 02-formalism/problems.md
+      - Solutions: 02-formalism/solutions.md
+  - "Module 03: One-dimensional systems":
+      - 03-one-dimensional-systems/README.md
+      - Problems: 03-one-dimensional-systems/problems.md
+      - Solutions: 03-one-dimensional-systems/solutions.md
+  - "Module 04: The harmonic oscillator":
+      - 04-harmonic-oscillator/README.md
+      - Problems: 04-harmonic-oscillator/problems.md
+      - Solutions: 04-harmonic-oscillator/solutions.md
+  - "Module 05: Angular momentum and spin":
+      - 05-angular-momentum-and-spin/README.md
+      - Problems: 05-angular-momentum-and-spin/problems.md
+      - Solutions: 05-angular-momentum-and-spin/solutions.md
+  - "Module 06: Central potentials and hydrogen":
+      - 06-central-potentials-hydrogen/README.md
+      - Problems: 06-central-potentials-hydrogen/problems.md
+      - Solutions: 06-central-potentials-hydrogen/solutions.md
+  - "Module 07: Approximation methods":
+      - 07-approximation-methods/README.md
+      - Problems: 07-approximation-methods/problems.md
+      - Solutions: 07-approximation-methods/solutions.md
+  - "Module 08: Time-dependent dynamics":
+      - 08-time-dependent-dynamics/README.md
+      - Problems: 08-time-dependent-dynamics/problems.md
+      - Solutions: 08-time-dependent-dynamics/solutions.md
+  - "Module 09: Scattering theory":
+      - 09-scattering-theory/README.md
+      - Problems: 09-scattering-theory/problems.md
+      - Solutions: 09-scattering-theory/solutions.md
+  - "Module 10: Symmetries":
+      - 10-symmetries/README.md
+      - Problems: 10-symmetries/problems.md
+      - Solutions: 10-symmetries/solutions.md
+  - "Module 11: Identical particles and second quantisation":
+      - 11-identical-particles/README.md
+      - Problems: 11-identical-particles/problems.md
+      - Solutions: 11-identical-particles/solutions.md
+  - "Module 12: Path integrals":
+      - 12-path-integrals/README.md
+      - Problems: 12-path-integrals/problems.md
+      - Solutions: 12-path-integrals/solutions.md
+  - "Module 13: Density matrices and entanglement":
+      - 13-density-matrices-entanglement/README.md
+      - Problems: 13-density-matrices-entanglement/problems.md
+      - Solutions: 13-density-matrices-entanglement/solutions.md
+  - "Module 14: Open systems and decoherence":
+      - 14-open-systems-decoherence/README.md
+      - Problems: 14-open-systems-decoherence/problems.md
+      - Solutions: 14-open-systems-decoherence/solutions.md
+  - "Module 15: Entanglement theory and quantum information":
+      - 15-entanglement-theory/README.md
+      - Problems: 15-entanglement-theory/problems.md
+      - Solutions: 15-entanglement-theory/solutions.md
+  - "Module 16: Quantum computation and error correction":
+      - 16-quantum-computation/README.md
+      - Problems: 16-quantum-computation/problems.md
+      - Solutions: 16-quantum-computation/solutions.md
+  - "Module 17: Quantum metrology and sensing":
+      - 17-quantum-metrology-sensing/README.md
+      - Problems: 17-quantum-metrology-sensing/problems.md
+      - Solutions: 17-quantum-metrology-sensing/solutions.md
+  - "Module 18: Relativistic quantum mechanics":
+      - 18-relativistic-qm/README.md
+      - Problems: 18-relativistic-qm/problems.md
+      - Solutions: 18-relativistic-qm/solutions.md
+  - "Module 19: Free quantum fields":
+      - 19-free-quantum-fields/README.md
+      - Problems: 19-free-quantum-fields/problems.md
+      - Solutions: 19-free-quantum-fields/solutions.md
+  - "Module 20: Interacting fields":
+      - 20-interacting-fields/README.md
+      - Problems: 20-interacting-fields/problems.md
+      - Solutions: 20-interacting-fields/solutions.md
+  - "Module 21: Quantum electrodynamics":
+      - 21-qed/README.md
+      - Problems: 21-qed/problems.md
+      - Solutions: 21-qed/solutions.md
+  - "Module 22: Renormalisation and effective field theory":
+      - 22-renormalization-eft/README.md
+      - Problems: 22-renormalization-eft/problems.md
+      - Solutions: 22-renormalization-eft/solutions.md
+  - "Module 23: Functional methods and non-abelian gauge theory":
+      - 23-gauge-theories/README.md
+      - Problems: 23-gauge-theories/problems.md
+      - Solutions: 23-gauge-theories/solutions.md
+  - "Module 24: The Standard Model":
+      - 24-standard-model/README.md
+      - Problems: 24-standard-model/problems.md
+      - Solutions: 24-standard-model/solutions.md
+  - "Module 25: Quantum many-body physics":
+      - 25-many-body/README.md
+      - Problems: 25-many-body/problems.md
+      - Solutions: 25-many-body/solutions.md
+  - "Module 26: Topological phases":
+      - 26-topological-phases/README.md
+      - Problems: 26-topological-phases/problems.md
+      - Solutions: 26-topological-phases/solutions.md
+  - "Module 27: Entanglement in field theory and many-body systems":
+      - 27-entanglement-in-field-theory/README.md
+      - Problems: 27-entanglement-in-field-theory/problems.md
+      - Solutions: 27-entanglement-in-field-theory/solutions.md
+  - "Module 28: Quantum fields in curved spacetime, black holes and holography":
+      - 28-curved-spacetime-holography/README.md
+      - Problems: 28-curved-spacetime-holography/problems.md
+      - Solutions: 28-curved-spacetime-holography/solutions.md
+  - "Module 29: Foundations and interpretations":
+      - 29-foundations-interpretations/README.md
+      - Problems: 29-foundations-interpretations/problems.md
+      - Solutions: 29-foundations-interpretations/solutions.md
+  - "Module 30: The frontier in 2026 and where to go next":
+      - 30-frontiers/README.md
+      - Problems: 30-frontiers/problems.md
+      - Solutions: 30-frontiers/solutions.md

@@ -1,0 +1,21 @@
+[project]
+name = "quantum-curriculum"
+version = "0.1.0"
+description = "A self-study curriculum in quantum mechanics, from wave mechanics to quantum field theory and current frontiers"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+    "sympy>=1.12",
+    "qutip>=5.0",
+    "jupytext>=1.16",
+    "jupyterlab>=4.0",
+    "pytest>=8.0",
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+    "pymdown-extensions>=10.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
