@@ -37,7 +37,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.integrate import quad, solve_ivp
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 ALPHA0 = 1 / 137.035999084  # fine-structure constant at q^2 = 0 (CODATA 2018)

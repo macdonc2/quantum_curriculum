@@ -36,7 +36,8 @@ from scipy import constants as const
 from scipy.integrate import cumulative_trapezoid, trapezoid
 from scipy.linalg import eigh
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 EH_EV = const.physical_constants["Hartree energy in eV"][0]  # E_h in eV

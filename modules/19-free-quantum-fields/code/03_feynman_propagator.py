@@ -44,7 +44,8 @@ import numpy as np
 from scipy.integrate import simpson
 from scipy.special import hankel2, kv
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 M = 1.0  # field mass (unit of energy)

@@ -39,7 +39,8 @@ from scipy import constants as sc
 from scipy.integrate import quad
 from scipy.special import zeta
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 ALPHA = sc.fine_structure  # fine-structure constant (CODATA 2022), dimensionless

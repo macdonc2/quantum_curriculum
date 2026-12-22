@@ -49,7 +49,8 @@ from scipy import constants as const
 from scipy.integrate import quad
 from scipy.optimize import brentq
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 R = const.R  # molar gas constant (J / mol K)

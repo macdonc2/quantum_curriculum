@@ -10,7 +10,7 @@ test:             ## run every script in modules/*/code (each one self-checks ag
 	.venv/bin/pytest -q
 
 notebooks:        ## convert every script to a Jupyter notebook alongside it
-	.venv/bin/jupytext --to ipynb modules/*/code/*.py
+	.venv/bin/jupytext --update --to ipynb modules/*/code/*.py
 
 serve:            ## browse the curriculum with rendered mathematics at http://127.0.0.1:8000
 	$(PY) tools/make_nav.py

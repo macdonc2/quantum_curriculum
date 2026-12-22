@@ -43,7 +43,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.linalg import expm, sqrtm
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 RNG = np.random.default_rng(18)  # seeded generator for the random Lorentz transformations

@@ -59,7 +59,8 @@ from scipy.special import sph_harm_y
 from sympy.physics.hydrogen import R_nl
 from sympy.physics.wigner import wigner_3j
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 rng = np.random.default_rng(1931)  # Wigner's book on group theory appeared in 1931

@@ -48,7 +48,8 @@ import numpy as np
 from scipy.linalg import eigh_tridiagonal, solve_banded
 from scipy.optimize import curve_fit
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 V0 = 7.5                                              # potential strength [hbar^2/(m L^2)]

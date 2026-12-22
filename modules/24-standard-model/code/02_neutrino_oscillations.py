@@ -39,7 +39,8 @@ import numpy as np
 from scipy import constants as sc
 from scipy.integrate import quad
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 HBARC_EV_M = sc.hbar * sc.c / sc.e  # hbar c in eV m (1.97327e-7)

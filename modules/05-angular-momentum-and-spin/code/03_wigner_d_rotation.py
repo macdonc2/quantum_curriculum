@@ -45,7 +45,8 @@ import numpy as np
 from scipy.linalg import expm
 from scipy.special import lpmv, sph_harm_y
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 rng = np.random.default_rng(5)  # seeded generator: the script is deterministic
 TOL = 1e-11  # absolute tolerance for comparisons (dimensionless)

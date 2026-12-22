@@ -40,7 +40,8 @@ import numpy as np
 import sympy as sp
 from scipy.optimize import minimize
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 G_F = 1.1663788e-5  # Fermi constant from the muon lifetime (GeV^-2)

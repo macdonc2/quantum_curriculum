@@ -53,7 +53,8 @@ from scipy import constants as C
 from scipy.integrate import cumulative_trapezoid
 from scipy.stats import chi2 as chi2_dist
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 rng = np.random.default_rng(1927)  # seeded: Davisson and Germer's year
 

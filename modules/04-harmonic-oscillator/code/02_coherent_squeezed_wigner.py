@@ -52,7 +52,8 @@ import qutip as qt
 from scipy.integrate import quad
 from scipy.special import eval_laguerre
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 
 N = 80  # Fock-space truncation (dimensionless)

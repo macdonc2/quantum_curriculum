@@ -52,7 +52,8 @@ except ImportError:  # older SciPy
         return sph_harm(m, l, phi, theta)
 
 
-FIG = Path(__file__).resolve().parent.parent / "figures"
+# Scripts know their own path; in Jupyter the working directory is code/.
+FIG = (Path(__file__).resolve().parent if "__file__" in globals() else Path.cwd()).parent / "figures"
 FIG.mkdir(exist_ok=True)
 rng = np.random.default_rng(7)  # seeded: the "Earth model" below is reproducible
 
